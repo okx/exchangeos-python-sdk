@@ -22,7 +22,7 @@ from typing import Any
 import pytest
 from eth_keys import keys  # type: ignore[attr-defined]
 
-from exos_python_sdk import (
+from exchangeos_python_sdk import (
     Action,
     Cancel,
     CancelAll,
