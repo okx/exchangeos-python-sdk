@@ -2,7 +2,7 @@ from decimal import Decimal
 
 import httpx
 
-from exos_python_sdk import (
+from exchangeos_python_sdk import (
     AccountBalance,
     AccountPositionTier,
     BearerAuth,
@@ -31,8 +31,8 @@ from exos_python_sdk import (
     TransactionReceipt,
     UserLimits,
 )
-from exos_python_sdk.websocket.messages import ChannelDataMessage, parse_message
-from exos_python_sdk.websocket.payloads import (
+from exchangeos_python_sdk.websocket.messages import ChannelDataMessage, parse_message
+from exchangeos_python_sdk.websocket.payloads import (
     BalanceAndPosition,
     EstimatedPrice,
     FundingsPayload,
