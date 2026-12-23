@@ -7,7 +7,7 @@ from typing import Any
 import httpx
 import pytest
 
-from exos_python_sdk import (
+from exchangeos_python_sdk import (
     Chain,
     Environment,
     ExchangeOSClient,
@@ -16,7 +16,7 @@ from exos_python_sdk import (
     RestMarketType,
     SecurityFundType,
 )
-from exos_python_sdk.api import MARKET_ENDPOINTS
+from exchangeos_python_sdk.api import MARKET_ENDPOINTS
 
 
 @dataclass(frozen=True)

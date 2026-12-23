@@ -2,7 +2,7 @@ from typing import Any
 
 import pytest
 
-from exos_python_sdk.api import (
+from exchangeos_python_sdk.api import (
     ACCOUNT_ENDPOINTS,
     MARKET_ENDPOINTS,
     TRADE_ENDPOINTS,
@@ -10,7 +10,7 @@ from exos_python_sdk.api import (
     MarketAPI,
     TradeAPI,
 )
-from exos_python_sdk.exceptions import ValidationError
+from exchangeos_python_sdk.exceptions import ValidationError
 
 
 class Recorder:
